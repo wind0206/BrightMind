@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bright Minds Management System &ndash; How to use it</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">Bright Minds <span>Management System</span></div>
+    <nav class="topnav">
+      <a href="#start">Getting started</a>
+      <a href="#tutor">For tutors</a>
+      <a href="#secretary">For the office</a>
+      <a href="#problems">If something goes wrong</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ------------------------------------------------------------------ hero -->
+<section class="hero">
+  <div class="wrap">
+    <div class="pill">Customer guide</div>
+    <h1>Learn the whole system in ten minutes</h1>
+    <p class="lead">
+      Bright Minds Management System keeps the students, the classes, the marks and the messages of a
+      language centre in one place. This page walks you through every screen in the order you will meet it.
+      Read the three steps below once, then follow either the tutor section or the office section &mdash;
+      whichever describes your role.
+    </p>
+
+    <div class="steps3">
+      <div class="stepcard">
+        <div class="num">1</div>
+        <h3>Install the runtime, once</h3>
+        <p>The program needs the free .NET 10 Desktop Runtime. Download the Windows x64 version and run the installer.</p>
+        <span class="url">dotnet.microsoft.com/download/dotnet/10.0</span>
+      </div>
+      <div class="stepcard">
+        <div class="num">2</div>
+        <h3>Open the program</h3>
+        <p>Double-click <span class="mono">BrightMinds.exe</span> in the folder you were given. The sign-in card appears after a second or two.</p>
+      </div>
+      <div class="stepcard">
+        <div class="num">3</div>
+        <h3>Sign in</h3>
+        <p>Type the user ID and password, choose the matching role, and press Login. The role must match the account.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- accounts -->
+<section id="start" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Your sign-in details</h2>
+      <p>Three demonstration accounts are created when the program is installed. They are the same on every computer.</p>
+    </div>
+
+    <table class="accounts">
+      <thead>
+        <tr><th>User ID</th><th>Password</th><th>Role to choose</th><th>What it is for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>T001</code></td><td><code>Tutor123!</code></td><td>Tutor</td><td>Colin Fraser &ndash; teaches A2-A and B1-A</td></tr>
+        <tr><td><code>T002</code></td><td><code>Tutor123!</code></td><td>Tutor</td><td>Second tutor &ndash; teaches B2-A</td></tr>
+        <tr><td><code>A001</code></td><td><code>Secretary123!</code></td><td>Secretary</td><td>The office &ndash; students, classes, messages</td></tr>
+      </tbody>
+    </table>
+
+    <div class="screen" style="margin-top:26px">
+      <figure class="shot">
+        <img src="images/01-login.png" alt="The sign-in screen of Bright Minds Management System">
+        <figcaption>Figure 1 &ndash; the sign-in screen. The red line only appears when a detail is wrong.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 1</span>
+        <h3>Signing in</h3>
+        <ol>
+          <li>Type the <strong>Username</strong> (the user ID, for example <code>T001</code>).</li>
+          <li>Type the <strong>Password</strong> (it appears as dots).</li>
+          <li>Choose the <strong>Role</strong> that matches the account &mdash; Tutor for T001 and T002, Secretary for A001.</li>
+          <li>Press <strong>Login</strong>.</li>
+        </ol>
+        <p class="note">A red line under the button tells you exactly what went wrong, and how many attempts are
+        left before the account is locked. Five wrong passwords in a row lock the account.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------------------ tutor -->
+<section id="tutor">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>For tutors</h2>
+      <p>Everything a tutor needs: the classes you teach, who is in them, how each student is progressing, and the marks.</p>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/03-dashboard.png" alt="Tutor dashboard with one card per class">
+        <figcaption>Figure 2 &ndash; My Classes. One card per class you teach.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 2</span>
+        <h3>My Classes &mdash; your home page</h3>
+        <ul>
+          <li>Each card is one class: the class code, the level, the weekly schedule and how many students are in it.</li>
+          <li>Press <strong>View Students</strong> on a card to open that class.</li>
+          <li>The menu on the left switches between My Classes, Proficiency Tracking and Assessment Records &mdash; you never have to sign out.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 3</span>
+        <h3>Inside a class</h3>
+        <ul>
+          <li>The dark header shows the class code and offers three actions: <strong>Back</strong>,
+              <strong>Lesson Schedule</strong> and <strong>Add Student</strong>.</li>
+          <li>The table lists every student with their student number, name and current CEFR level.</li>
+          <li><strong>View Profile</strong> on a row opens that student's record.</li>
+          <li><strong>Lesson Schedule</strong> opens the planner for this class; <strong>Add Student</strong> adds a
+              learner to it (Figure 9 below).</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/04-class-list.png" alt="Class student list for B1-A">
+        <figcaption>Figure 3 &ndash; the students of one class.</figcaption>
+      </figure>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/06-tracker.png" alt="Proficiency tracker listing a whole class">
+        <figcaption>Figure 4 &ndash; Proficiency Tracker: the whole class at a glance.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 4</span>
+        <h3>Proficiency Tracking</h3>
+        <ul>
+          <li>Choose a class in the box at the top; the table reloads for that class.</li>
+          <li>Each row shows the student, the current level and the four skill ratings out of five.</li>
+          <li><strong>Open Profile</strong> jumps to the student's record. <strong>Back</strong> returns to My Classes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 5</span>
+        <h3>The student's profile</h3>
+        <ol>
+          <li>The name and the current CEFR level are the headline &mdash; that is the number the centre reports.</li>
+          <li>Rate <strong>Listening</strong>, <strong>Speaking</strong>, <strong>Reading</strong> and
+              <strong>Writing</strong> from 1 to 5 with the circles.</li>
+          <li>Write what you noticed under <strong>Notes on progress</strong>, and what to work on next under
+              <strong>Recommended focus areas</strong>.</li>
+          <li>Press <strong>Update Profile</strong>. The level is recalculated from the four ratings, and it is
+              never lowered by a weak term.</li>
+          <li><strong>Export PDF</strong> writes a one-page report to <span class="mono">Documents\BrightMinds\Reports</span>
+              and opens the folder with the file selected.</li>
+        </ol>
+        <p class="note">The export happens instantly and the folder opens by itself, so there is nothing to search for afterwards.</p>
+      </div>
+      <figure class="shot">
+        <img src="images/05-student-profile.png" alt="Student profile with CEFR level and skill ratings">
+        <figcaption>Figure 5 &ndash; the profile sheet: level, ratings, notes, export.</figcaption>
+      </figure>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/07-assessment-entry.png" alt="Assessment entry form">
+        <figcaption>Figure 6 &ndash; recording one exam.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 6</span>
+        <h3>Recording an assessment</h3>
+        <ul>
+          <li>The student and the language are already filled in; you choose the type
+              (<strong>EndOfTerm</strong>, <strong>Mock</strong> or <strong>External</strong>) and the date.</li>
+          <li><strong>Skills assessed</strong> and <strong>Scores/results</strong> are required; the date cannot be in the future.</li>
+          <li>Press <strong>Save Record</strong>. A message under the form confirms it, naming any field that is wrong.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 7</span>
+        <h3>Looking a mark up again</h3>
+        <ul>
+          <li>Filter by <strong>class</strong>, <strong>student</strong> and <strong>type</strong>, then press <strong>Search</strong>.</li>
+          <li>Choosing a student overrides the class filter, because a student already belongs to one class.</li>
+          <li>If nothing matches, the status line says so instead of leaving an empty table unexplained.</li>
+          <li><strong>New Assessment</strong> opens the form above for the chosen student;
+              <strong>Export Report</strong> writes the rows on screen to a CSV file in the same Reports folder.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/08-assessment-records.png" alt="Assessment records and grade query">
+        <figcaption>Figure 7 &ndash; every exam record, filterable.</figcaption>
+      </figure>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/15-lesson-planner.png" alt="Lesson session planner">
+        <figcaption>Figure 8 &ndash; scheduling a session.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 8</span>
+        <h3>Lesson Schedule</h3>
+        <ul>
+          <li>The class is already chosen when you open the planner from a class.</li>
+          <li>Pick the date and the room, then press <strong>Save Session</strong>. A date is required.</li>
+          <li>The list underneath shows every session already scheduled for the week.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 9</span>
+        <h3>Adding a learner to your class</h3>
+        <ul>
+          <li>The class is shown but cannot be edited &mdash; you can only add to a class you teach.</li>
+          <li>Enter the name, the date of birth, the entry test score (a whole number from 0 to 100) and the
+              starting level.</li>
+          <li>Press <strong>Save Student</strong>; the next student number is allocated automatically.</li>
+        </ul>
+        <p class="note">Guardian, consent and medical details are not on this form on purpose &mdash; they belong to
+        the office (Figure 11).</p>
+      </div>
+      <figure class="shot">
+        <img src="images/12-add-student.png" alt="Add student form">
+        <figcaption>Figure 9 &ndash; the tutor's short form.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------------------------- secretary -->
+<section id="secretary" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>For the office</h2>
+      <p>Enrolment, the student list, legal records, messages and the timetable all live in the secretary's three sections.</p>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/09-student-management.png" alt="Student management table">
+        <figcaption>Figure 10 &ndash; every student in the school.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 10</span>
+        <h3>Student Management</h3>
+        <ul>
+          <li>Every student is listed with the name, the date of birth and an <strong>Edit</strong> button.</li>
+          <li><strong>Edit</strong> opens that student's profile, the same sheet the tutor sees.</li>
+          <li><strong>+ Enroll Student</strong> in the top right opens the enrolment form.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 11</span>
+        <h3>Enrolling a student</h3>
+        <ol>
+          <li>Choose the <strong>Adult Student</strong> tab or the <strong>Junior Student (Under 18)</strong> tab &mdash; the form changes with the choice.</li>
+          <li>Fill Section 1 (student details) and Section 2 (course details). Name, date of birth, phone and language are required.</li>
+          <li>For a junior, fill the guardian details, the guardian consent and the medical notes.</li>
+          <li>Press <strong>Save Enrollment</strong>. The new student number appears and the table behind is refreshed.</li>
+          <li><strong>Compliance Data</strong> is only enabled once the student exists &mdash; it opens Figure 12 for that student.</li>
+        </ol>
+      </div>
+      <figure class="shot">
+        <img src="images/10-enrolment.png" alt="Student enrolment form, adult tab">
+        <figcaption>Figure 11 &ndash; the enrolment form (adult tab shown).</figcaption>
+      </figure>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/11-enrolment-declaration.png" alt="Bottom of the enrolment form with the declaration">
+        <figcaption>Figure 12 &ndash; the bottom of the same form: declaration, then Save, Clear or Back.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 12</span>
+        <h3>Finishing the form</h3>
+        <ul>
+          <li>Scroll to the bottom: the declaration, then <strong>Save Enrollment</strong>, <strong>Clear Form</strong> and <strong>Back</strong>.</li>
+          <li><strong>Clear Form</strong> empties every field without saving; <strong>Back</strong> leaves the screen.</li>
+          <li>Nothing is written to the data file until Save Enrollment is pressed.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 13</span>
+        <h3>The legal compliance record</h3>
+        <ul>
+          <li>The student's name and number are read-only &mdash; the record belongs to a student who already exists.</li>
+          <li>Tick the <strong>consent</strong>, choose the <strong>retention date</strong>, and fill in the
+              <strong>emergency contact</strong> name, phone and relationship.</li>
+          <li>The retention date cannot be in the past or earlier than the date of birth; the message under the form says so.</li>
+          <li><strong>Save Compliance Data</strong> writes the four values back to the student.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/16-compliance.png" alt="Legal compliance record">
+        <figcaption>Figure 13 &ndash; consent, retention and the emergency contact.</figcaption>
+      </figure>
+    </div>
+
+    <div class="screen">
+      <figure class="shot">
+        <img src="images/13-notification.png" alt="Notification centre">
+        <figcaption>Figure 14 &ndash; sending a notice and the list of notices already sent.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Screen 14</span>
+        <h3>Notification Centre</h3>
+        <ol>
+          <li>Choose the <strong>audience</strong>: all students, one class or one student. Choosing one class enables the class box next to it.</li>
+          <li>Type a <strong>subject</strong> and a <strong>message</strong> &mdash; both are required.</li>
+          <li>Press <strong>Send Notification</strong>. The table underneath lists every notice sent, with the date, the audience, the subject and the status.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="screen reverse">
+      <div>
+        <span class="tag">Screen 15</span>
+        <h3>Class Management</h3>
+        <ul>
+          <li>The table lists every class with the course, the level, the tutor, the number of students and the room.</li>
+          <li><strong>Add Class</strong> creates a class with a generated code (NEW-01, NEW-02 and so on) and selects it.</li>
+          <li><strong>Assign Tutor</strong> attaches the tutor chosen below the table to the selected class.</li>
+          <li>Edit the room and press <strong>Save Changes</strong>; everything survives a restart.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/14-class-management.png" alt="Class management table">
+        <figcaption>Figure 15 &ndash; the class table and the editor underneath.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- --------------------------------------------------------------- problems -->
+<section id="problems">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>If something goes wrong</h2>
+      <p>Almost everything has an answer on the screen itself. These are the messages you are most likely to meet.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card stop">
+        <h3>The window never appears</h3>
+        <p>The .NET 10 Desktop Runtime is missing. Install the Windows x64 version from
+        <span class="mono">dotnet.microsoft.com/en-us/download/dotnet/10.0</span> and start the program again.</p>
+      </div>
+      <div class="card warn">
+        <h3>&ldquo;The password is incorrect. 4 attempt(s) left&hellip;&rdquo;</h3>
+        <p>The password or the role does not match the account. Check both. After five wrong passwords the
+        account is locked and the message says so.</p>
+      </div>
+      <div class="card warn">
+        <h3>&ldquo;The entry test score must be a whole number between 0 and 100.&rdquo;</h3>
+        <p>Type digits only. The same rule protects every score box, including the skill ratings, which run from 1 to 5.</p>
+      </div>
+      <div class="card warn">
+        <h3>&ldquo;The retention date cannot be in the past.&rdquo;</h3>
+        <p>The compliance record keeps data until a future date. Choose today or later; it also cannot be earlier
+        than the student's date of birth.</p>
+      </div>
+      <div class="card ok">
+        <h3>The demo data is back</h3>
+        <p>The data file was damaged or locked, so it was moved aside (the old one keeps a name ending in
+        <span class="mono">.broken-</span>) and the demonstration data was rebuilt. Nothing else was lost.</p>
+      </div>
+      <div class="card ok">
+        <h3>An exported report cannot be found</h3>
+        <p>Exports go to <span class="mono">Documents\BrightMinds\Reports</span> and the folder opens by itself
+        with the file selected. Exports made while a file of the same name is open will refuse politely.</p>
+      </div>
+    </div>
+
+    <div class="tip" style="margin-top:26px">
+      <div>
+        <h3 style="margin-top:0">Where the data lives</h3>
+        <p>There is no database to configure. Everything you enter is stored in one file on your own Windows
+        account:</p>
+        <p><code>%APPDATA%\BrightMinds\store.json</code></p>
+        <p>It is saved every time you press a button that says Save or Send, and it is private to the
+        Windows user who is signed in. Deleting that file resets the program to the demonstration data.</p>
+      </div>
+      <div>
+        <h3 style="margin-top:0">If a screen looks empty</h3>
+        <p>A blank table usually means the filter above it excludes everything &mdash; the status line under the
+        table always says how many rows were found, and <em>No records match the selected filters</em> is the
+        message to look for.</p>
+        <p>If the program itself does not open, read
+        <code>%APPDATA%\BrightMinds\error.log</code>: it records what happened, and it is the file to send if you
+        need help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Bright Minds Language Learning Centre &mdash; management system, customer guide.</div>
+    <div>Screenshots taken from the running application.</div>
+  </div>
+</footer>
+
+</body>
+</html>
